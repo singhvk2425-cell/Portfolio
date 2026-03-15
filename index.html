@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishal Kumar Singh | Web Developer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --primary: #0ea5e9; --dark: #0f172a; --light: #f8fafc; --text-main: #1e293b; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: var(--light); color: var(--text-main); line-height: 1.6; scroll-behavior: smooth; }
+        header { background: linear-gradient(135deg, var(--dark) 0%, #1e293b 100%); color: white; padding: 80px 20px; text-align: center; border-bottom: 5px solid var(--primary); }
+        .profile-img { width: 170px; height: 170px; border-radius: 50%; border: 4px solid var(--primary); margin-bottom: 20px; object-fit: cover; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+        header h1 { font-size: 2.8rem; margin-bottom: 10px; }
+        header p { font-size: 1.2rem; color: #94a3b8; margin-bottom: 20px; font-weight: 300; }
+        .social-links { display: flex; justify-content: center; gap: 25px; margin-top: 15px; }
+        .social-links a { color: white; font-size: 2rem; transition: 0.3s; }
+        .social-links a:hover { color: var(--primary); transform: translateY(-3px); }
+        nav { background: white; padding: 15px; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        nav a { text-decoration: none; color: var(--text-main); margin: 0 20px; font-weight: 600; font-size: 0.9rem; }
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        .section { margin-bottom: 40px; background: white; padding: 35px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-top: 4px solid var(--primary); }
+        h2 { font-size: 1.8rem; margin-bottom: 20px; color: var(--dark); display: flex; align-items: center; gap: 10px; }
+        .skill-badge { background: #e0f2fe; color: #0369a1; padding: 8px 18px; border-radius: 50px; display: inline-block; margin: 5px; font-weight: 600; font-size: 0.85rem; border: 1px solid #bae6fd; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { border: 1px solid #e2e8f0; padding: 25px; border-radius: 12px; transition: 0.3s; background: #fff; }
+        .card:hover { transform: translateY(-5px); border-color: var(--primary); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+        .card h3 { color: var(--primary); margin-bottom: 12px; }
+        .contact-info { display: flex; justify-content: center; gap: 30px; margin-top: 10px; font-size: 0.9rem; color: #cbd5e1; }
+        footer { text-align: center; padding: 40px; background: var(--dark); color: white; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="Photo.jpg" alt="Vishal Kumar Singh" class="profile-img">
+    <h1>Vishal Kumar Singh</h1>
+    <p>Aspiring Web Developer & CRM Professional | MCA Fresher</p>
+    <div class="contact-info">
+        <span><i class="fas fa-envelope"></i> singhvk2425@gmail.com</span>
+        <span><i class="fas fa-phone"></i> +91 9110116102</span>
+    </div>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/vishal-kumar-singh-530404216" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+</header>
+
+<nav>
+    <a href="#about">Summary</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+</nav>
+
+<div class="container">
+    <section id="about" class="section">
+        <h2><i class="fas fa-user-tie"></i> Professional Summary</h2>
+        <p>Entry-level IT professional and MCA graduate with a strong analytical mindset and hands-on experience in modern web technologies. I specialize in building responsive web applications and data-driven CRM tools using Python, SQL, and JavaScript. Committed to delivering high-quality, user-focused software solutions through meticulous documentation and efficient debugging.</p>
+    </section>
+
+    <section id="skills" class="section">
+        <h2><i class="fas fa-code"></i> Technical Expertise</h2>
+        <div>
+            <h4 style="margin: 10px 5px;">Core Programming & Web:</h4>
+            <div class="skill-badge">Python</div> <div class="skill-badge">Java</div> <div class="skill-badge">C</div> 
+            <div class="skill-badge">HTML5 & CSS3</div> <div class="skill-badge">JavaScript</div> <div class="skill-badge">VS Code</div>
+        </div>
+        <div style="margin-top: 15px;">
+            <h4 style="margin: 10px 5px;">Database & CRM Tools:</h4>
+            <div class="skill-badge">SQL</div> <div class="skill-badge">MySQL</div> <div class="skill-badge">SQLite</div> 
+            <div class="skill-badge">MS Excel (Advanced)</div> <div class="skill-badge">Pivot Tables</div> <div class="skill-badge">VBA Macros</div>
+        </div>
+        <div style="margin-top: 15px;">
+            <h4 style="margin: 10px 5px;">Developer Tools:</h4>
+            <div class="skill-badge">Git & GitHub</div> <div class="skill-badge">SDLC</div> <div class="skill-badge">Agile Methodology</div> 
+            <div class="skill-badge">OOP</div> <div class="skill-badge">Troubleshooting</div> 
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2><i class="fas fa-project-diagram"></i> Key Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Responsive Personal Portfolio</h3>
+                <p>Developed a mobile-first site showcasing technical skills and education using semantic HTML5 and reusable CSS components[cite: 31]. Focus on clean UI/UX and cross-browser compatibility.</p>
+            </div>
+            <div class="card">
+                <h3>CRM Management System</h3>
+                <p>Built a desktop CRUD application using Python and SQLite to manage client/student data with secure authentication and modular code structure.</p>
+            </div>
+            <div class="card">
+                <h3>Data Visualization Tracker</h3>
+                <p>Designed an advanced Excel-based tracker using Pivot Tables and VBA to visualize usage patterns and automate repetitive calculations</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+        <div class="grid">
+            <div class="card">
+                <h4>Master of Computer Applications (MCA)</h4>
+                <p>Lovely Professional University</p>
+                <p><strong>GPA: 67.40% (2023-2025)</strong> </p>
+            </div>
+            <div class="card">
+                <h4>B.Sc. in Information Technology</h4>
+                <p>T.M. University </p>
+                <p><strong>GPA: 76.25% (2019-2022)</strong></p>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Vishal Kumar Singh | Professional IT Portfolio</p>
+</footer>
+
+</body>
+</html>
